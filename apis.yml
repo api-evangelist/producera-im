@@ -1,0 +1,28 @@
+aid: producera-im
+name: producera.im
+description: 'producera.im is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/producera-im/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://producera.im
+- type: Documentation
+  url: https://producera.im/llms.txt
+x-submission-notes: REST API /api/v1/songs and MCP /mcp per llms.txt. Instrumental music from editable
+  recipes; its own recipe and version layer over ACE-Step and Stable Audio, name those models honestly.
+x-submission-probe: 2026-12-24 root 200, invented path 404; llms.txt 200; /mcp 401
